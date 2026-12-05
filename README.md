@@ -1,2 +1,1 @@
-# Adaptive-Ai-Reality-Trust-Engine-
-A Multimodal Framework for Authenticating Digital Content and Preventing AI-Driven Misinformation.Visibility- Public (portfolio-il display cheyyan)Initialize repositoryAdd a README file – tick cheyyuka.Add .gitignore – None for now.License – None for now.
+AARTE – Adaptive AI Reality Trust Engine is an AI-based project designed to detect fake and manipulated digital content, including images, videos, audio, and text. It uses multimodal AI techniques and forensic analysis to identify deepfakes and AI-generated misinformation. The system generates a Trust Score to indicate how reliable or authentic the content is, helping users identify fake information and promoting digital trust.
